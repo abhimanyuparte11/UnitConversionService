@@ -1,0 +1,11 @@
+D:\UnitConversionService\src\UnitConversion.Core\bin\Debug\net10.0\UnitConversion.Core.deps.json
+D:\UnitConversionService\src\UnitConversion.Core\bin\Debug\net10.0\UnitConversion.Core.dll
+D:\UnitConversionService\src\UnitConversion.Core\bin\Debug\net10.0\UnitConversion.Core.pdb
+D:\UnitConversionService\src\UnitConversion.Core\obj\Debug\net10.0\UnitConversion.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnitConversionService\src\UnitConversion.Core\obj\Debug\net10.0\UnitConversion.Core.AssemblyInfoInputs.cache
+D:\UnitConversionService\src\UnitConversion.Core\obj\Debug\net10.0\UnitConversion.Core.AssemblyInfo.cs
+D:\UnitConversionService\src\UnitConversion.Core\obj\Debug\net10.0\UnitConversion.Core.csproj.CoreCompileInputs.cache
+D:\UnitConversionService\src\UnitConversion.Core\obj\Debug\net10.0\UnitConversion.Core.dll
+D:\UnitConversionService\src\UnitConversion.Core\obj\Debug\net10.0\refint\UnitConversion.Core.dll
+D:\UnitConversionService\src\UnitConversion.Core\obj\Debug\net10.0\UnitConversion.Core.pdb
+D:\UnitConversionService\src\UnitConversion.Core\obj\Debug\net10.0\ref\UnitConversion.Core.dll
